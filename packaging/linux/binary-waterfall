@@ -1,3 +1,7 @@
-#!/bin/sh
-export PYTHONPATH=/usr/share/binary-waterfall
-exec /usr/bin/python3 -m binary_waterfall "$@"
+#!/usr/bin/python3 -I
+import sys
+
+sys.path.insert(0, "/usr/share/binary-waterfall")
+from binary_waterfall import run
+
+run()
